@@ -24,6 +24,10 @@ Crée la PR avec tous le monde en Reviewer.
 
 Mettre une brev description ainsi que les labels qui correspondent.
 
+### Indiqué l'issue linké
+
+Dans la description, il te faut ajouter `RESOLVE #<id_de_l'issue>` afin de savoir qu'elle est l'issue de ta branche et que github la mette automatiquement en "Review"
+
 ## Merge
 
 Pour merger une PR, il faudra **2 review approve** minimume.
