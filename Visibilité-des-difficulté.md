@@ -8,11 +8,11 @@
 * à quelle moment on peut dessiner ou écrire
 * Ne pas revoir un dessin / text déjà fait dans le flux
 
-## Gestion des utilisateur 
+## Gestion des utilisateur 
 * Trouvé un moyen d'identifié qqn pendant un certain temps
 * solution : surement localstorage
 
-## Lobby Création de la party et paramètre
+## Lobby Création de la party et paramètre
 * Création du salon (liens de partage)
 * Paramètre, Gestion, administration etc...
 
