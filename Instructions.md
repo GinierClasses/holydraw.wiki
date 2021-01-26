@@ -1,6 +1,7 @@
 avec:
-- une table de matière
-- documentation technique ( decrire frameworks bien particuliers / MCD / MLD / arborescence des fichiers pour decrire l'architecture/ decrire l'architecture / Diagrames de cas, flux , sequence / )
+- Une page de garde
+- Une table des matières
+- Documentation technique ( description des frameworks bien particuliers / MCD / MLD / arborescence des fichiers pour décrire l'architecture/ décrire l'architecture / Diagrammes de cas, flux , séquences / )
 - Difficultés rencontrées
-- Conclusions
-- une page de wiki pour chaque review et retro de sprints
+- Conclusion
+- Une page de wiki pour chaque review et retro de sprints
