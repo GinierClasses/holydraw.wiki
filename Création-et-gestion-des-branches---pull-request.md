@@ -20,6 +20,8 @@ Ex :
 
 ## Pull Request
 
+[Liens vers le saint tuto Git](https://docs.google.com/document/d/1KS-0kM_XlFS21meurJs8yzSDV7TEVVa9U8aqfoQJ4E8/edit#heading=h.r0ftktnjwzgo)
+
 ℹ️ Quand tu fais la Pull Request, passe ton ticket dans _Pending Review_.
 
 Créer la PR avec **tout le monde** en Reviewer.
