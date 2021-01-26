@@ -1,9 +1,9 @@
 # [nom de l'application]
 
-Application qui reprend le concepte du téléphone arabe mais avec des dessins!
+Application qui reprend le concept du téléphone arabe, en y intégrant du dessin.
 
-Il sera indispensable d'utilisé des Framework ainsi qu'une bonne gestion du Flux.
-Voici d'ou viens notre [inspirations](https://garticphone.com/).
+Il sera indispensable d'utiliser des Frameworks ainsi qu'une bonne gestion du Flux.
+Voici d'où vient notre [inspiration](https://garticphone.com/).
 
 ## BACKEND
 
