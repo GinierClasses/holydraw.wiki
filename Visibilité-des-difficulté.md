@@ -1,20 +1,20 @@
 ## Les Dessins
-* il faut pouvoir crée des dessins en JavaScript
-* il faut pouvoir modifié la couleur du stylé
+* Il faut pouvoir créer des dessins en JavaScript
+* Il faut pouvoir modifier la couleur du style
 * Faire des forms 
-* Stocké le dessin dans le Backend
+* Stocker le dessin dans le Backend
 
 ## Flux de la partie
-* à quelle moment on peut dessiner ou écrire
-* Ne pas revoir un dessin / text déjà fait dans le flux
+* A quel moment on peut dessiner ou écrire
+* Ne pas revoir un dessin / phrase déjà fait dans le flux
 
-## Gestion des utilisateur 
-* Trouvé un moyen d'identifié qqn pendant un certain temps
+## Gestion des utilisateurs
+* Trouver un moyen d'identifier qqn pendant un certain temps
 * solution : surement localstorage
 
-## Lobby Création de la party et paramètre
-* Création du salon (liens de partage)
-* Paramètre, Gestion, administration etc...
+## Lobby Création de la party et paramètres
+* Création du salon (lien de partage)
+* Paramètres, Gestion, administration etc...
 
 
 ![schema](https://zupimages.net/up/21/04/nukn.png)
