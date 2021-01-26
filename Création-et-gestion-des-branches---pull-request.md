@@ -1,6 +1,6 @@
 ## Création de la branche
 
-Lorsque que tu **commence** un ticket, passe le en _In Progress_.
+ℹ️ Lorsque que tu **commence** un ticket, passe le en _In Progress_.
 
 #### Nom
 
@@ -20,7 +20,7 @@ Ex :
 
 ## Pull Request
 
-Quand tu fais la Pull Request, passe ton ticket dans _Pending Review_.
+ℹ️ Quand tu fais la Pull Request, passe ton ticket dans _Pending Review_.
 
 Créer la PR avec **tout le monde** en Reviewer.
 
