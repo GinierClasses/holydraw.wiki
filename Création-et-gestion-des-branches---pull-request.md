@@ -1,5 +1,7 @@
 ## Création de la branche
 
+Lorsque que tu **commence** un ticket, passe le en _In Progress_.
+
 #### Nom
 
 `T<id_du_ticket>_my-exemple-branch`
@@ -18,6 +20,8 @@ Ex :
 
 ## Pull Request
 
+Quand tu fais la Pull Request, passe ton ticket dans _Pending Review_.
+
 Créer la PR avec **tout le monde** en Reviewer.
 
 **La PR doit pointer sur la branche du SPRINT** qui ont le nom "sprint-1" / "sprint-2" etc...
@@ -29,5 +33,7 @@ Mettre une brève description ainsi que les labels qui correspondent.
 Dans la description, il te faut ajouter `RESOLVE #<id_de_l'issue>` afin de savoir quelle est l'issue de ta branche et que github la mette automatiquement en "Review"
 
 ## Merge
+
+Une fois ta PR mergé, passe ton ticket en _Done_.
 
 Pour merger une PR, il faudra **2 review approve** minimum.
