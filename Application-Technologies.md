@@ -22,4 +22,4 @@ Framework :
 - [React](https://fr.reactjs.org/) - Base principal
 - [react-router-dom](https://reactrouter.com/web/guides/quick-start) - Gère la navigation
 - [rsuits](https://rsuitejs.com/) - Interface utilisateur
-- 
+- [emotion](https://emotion.sh/docs/introduction) - Permet de faire du `CSS` sans `CSS`
