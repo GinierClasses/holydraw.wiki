@@ -16,5 +16,8 @@
 * Création du salon (lien de partage)
 * Paramètres, Gestion, administration etc...
 
+## WEbsocket
+https://developer.okta.com/blog/2019/11/21/csharp-websockets-tutorial
+
 
 ![schema](https://zupimages.net/up/21/04/nukn.png)
