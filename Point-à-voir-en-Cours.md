@@ -1,4 +1,5 @@
 * [ ] Définir la tache du controller de Base
+* [ ] Trouver le nom
 * [ ] Définir qui s'occupe des Vues de Bases
 * [ ] faire un schéma du flux ensemble
 * [ ] faire un point pour trouver la solution d'entityframework
