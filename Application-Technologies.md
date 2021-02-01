@@ -1,4 +1,4 @@
-# [nom de l'application]
+# HolyDraw
 
 Application qui reprend le concept du téléphone arabe, en y intégrant du dessin.
 
