@@ -1,8 +1,8 @@
 ## Table des matières
 
 ## Doc technique
-Framework :
-* BACKEND
+Framework : 
+BACKEND
  * Utilisation de C#.
  * Création de l'api en suivant [la doc Microsoft](https://docs.microsoft.com/fr-ch/aspnet/core/tutorials/first-web-api?view=aspnetcore-5.0&tabs=visual-studio).
 Framework utilisés :
