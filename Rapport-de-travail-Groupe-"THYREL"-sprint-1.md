@@ -1,15 +1,15 @@
-##Table des matières
+## Table des matières
 
-##Doc technique
-#Framework
-#Conception
+## Doc technique
+# Framework
+# Conception
 
-##Difficultés rencontrées
+## Difficultés rencontrées
 
-##Solutions
+## Solutions
 
-##Conclusion
+## Conclusion
 
-##Annexe :
+## Annexe :
   *Journal de travail sprint
   *Journal de travail retro
