@@ -1,18 +1,15 @@
 ## Table des matières
 
 ## Doc technique
-* Framework
+Framework :
  * BACKEND
-
 Utilisation de C#.
 Création de l'api en suivant [la doc Microsoft](https://docs.microsoft.com/fr-ch/aspnet/core/tutorials/first-web-api?view=aspnetcore-5.0&tabs=visual-studio).
-
 Framework : 
 - [Entity Framework](https://docs.microsoft.com/en-us/ef/) - Gestion des données
 -
 
-* FRONTED
-
+FRONTED:
 Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 
 Framework :
