@@ -11,5 +11,5 @@
 ## Conclusion
 
 ## Annexe :
-  *Journal de travail sprint
-  *Journal de travail retro
+  * Journal de travail sprint
+  * Journal de travail retro
