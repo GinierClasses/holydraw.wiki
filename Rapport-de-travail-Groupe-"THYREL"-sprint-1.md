@@ -2,6 +2,7 @@
 
 ## Doc technique
 * Framework
+
 * Conception
 
 ## Difficultés rencontrées
@@ -11,5 +12,6 @@
 ## Conclusion
 
 ## Annexe :
-  * Journal de travail sprint
-  * Journal de travail retro
+* Journal de travail sprint
+
+* Journal de travail retro
