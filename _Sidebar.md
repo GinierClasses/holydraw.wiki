@@ -11,6 +11,8 @@ Rapport de travail Groupe "THYREL" sprint-1
 * [[1 Difficultés rencontrées]]
 * [[1 Solutions]]
 * [[1 Conclusion]]
+  * [[Journal de travail sprint-1]]
+  * [[Journal de travail retro-1]]
 
 Rapport de travail Groupe "THYREL" sprint-2
 
