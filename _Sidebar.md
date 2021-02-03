@@ -13,3 +13,7 @@ Rapport de travail Groupe "THYREL" sprint-4
 Rapport de travail Groupe "THYREL" sprint-5
 
 Rapport de travail Groupe "THYREL" sprint-6
+
+Rapport de travail Groupe "THYREL" sprint-7
+
+Rapport de travail Groupe "THYREL" sprint-8
