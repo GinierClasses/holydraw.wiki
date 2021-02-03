@@ -3,16 +3,16 @@
 ## Doc technique
 Framework :
 * BACKEND
-Utilisation de C#.
-Création de l'api en suivant [la doc Microsoft](https://docs.microsoft.com/fr-ch/aspnet/core/tutorials/first-web-api?view=aspnetcore-5.0&tabs=visual-studio).
-Framework : 
+ * Utilisation de C#.
+ * Création de l'api en suivant [la doc Microsoft](https://docs.microsoft.com/fr-ch/aspnet/core/tutorials/first-web-api?view=aspnetcore-5.0&tabs=visual-studio).
+Framework utilisés :
 - [Entity Framework](https://docs.microsoft.com/en-us/ef/) - Gestion des données
 -
 
 FRONTED:
-Utilisation d'un site web. Il utilisera `React` comme Framework principal.
+ * Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 
-Framework :
+Framework utilisés :
 - [React](https://fr.reactjs.org/) - Base principal
 - [react-router-dom](https://reactrouter.com/web/guides/quick-start) - Gère la navigation
 - [rsuits](https://rsuitejs.com/) - Interface utilisateur
