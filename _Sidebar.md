@@ -4,7 +4,6 @@ Thyrel's docs
 * [[Point à voir en Cours]] 
   * [[Instructions]]
 
-* [[1 Rapport de travail Group machin]]
 Rapport de travail Groupe "THYREL" sprint-1
 * [[1 Table des matières]]
 * [[1 Doc : Framework]]
