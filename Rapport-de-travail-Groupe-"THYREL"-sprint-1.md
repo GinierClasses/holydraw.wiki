@@ -19,7 +19,7 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 - [rsuits](https://rsuitejs.com/) - Interface utilisateur
 - [emotion](https://emotion.sh/docs/introduction) - Permet de faire du `CSS` sans `CSS`
 
-### Conception
+### Conception :
 
 ## Difficultés rencontrées
 * Les Dessins
