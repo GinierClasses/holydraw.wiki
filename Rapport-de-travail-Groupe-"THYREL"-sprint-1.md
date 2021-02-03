@@ -57,5 +57,5 @@ https://developer.okta.com/blog/2019/11/21/csharp-websockets-tutorial
 ## Conclusion
 
 ## Annexe :
-[[Journal de travail sprint 1]]
-[[Journal de travail retro 1]]
+* [[Journal de travail sprint 1]]
+* [[Journal de travail retro 1]]
