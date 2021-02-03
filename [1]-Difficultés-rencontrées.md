@@ -1,0 +1,1 @@
+Difficultés rencontrées lors du sprint-1
