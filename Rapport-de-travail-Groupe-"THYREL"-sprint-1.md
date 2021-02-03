@@ -1,16 +1,18 @@
 ## Table des matières
 
 ## Doc technique
-Framework: 
-BACKEND
- * Utilisation de C#.
- * Création de l'api en suivant [la doc Microsoft](https://docs.microsoft.com/fr-ch/aspnet/core/tutorials/first-web-api?view=aspnetcore-5.0&tabs=visual-studio).
+Framework:
+ 
+#### BACKEND
+Utilisation de C#.
+Création de l'api en suivant [la doc Microsoft](https://docs.microsoft.com/fr-ch/aspnet/core/tutorials/first-web-api?view=aspnetcore-5.0&tabs=visual-studio).
+
 Framework utilisés :
 - [Entity Framework](https://docs.microsoft.com/en-us/ef/) - Gestion des données
 -
 
-FRONTED:
- * Utilisation d'un site web. Il utilisera `React` comme Framework principal.
+#### FRONTED
+Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 
 - [React](https://fr.reactjs.org/) - Base principal
 - [react-router-dom](https://reactrouter.com/web/guides/quick-start) - Gère la navigation
@@ -41,8 +43,7 @@ FRONTED:
 * WEbsocket
 https://developer.okta.com/blog/2019/11/21/csharp-websockets-tutorial
 
-
-![schema](https://zupimages.net/up/21/04/nukn.png)
+<img src="https://zupimages.net/up/21/04/nukn.png" alt="schema" width="400" />
 
 ## Solutions
 
