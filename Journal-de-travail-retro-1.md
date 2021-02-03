@@ -1,0 +1,1 @@
+Journal de travail pour la retro suite au sprint-1
