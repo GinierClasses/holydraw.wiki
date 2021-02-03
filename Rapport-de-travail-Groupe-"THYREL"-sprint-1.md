@@ -1,8 +1,8 @@
 ## Table des matières
 
 ## Doc technique
-# Framework
-# Conception
+* Framework
+* Conception
 
 ## Difficultés rencontrées
 
