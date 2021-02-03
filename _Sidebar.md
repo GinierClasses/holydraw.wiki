@@ -1,8 +1,4 @@
 [[Thyrel's docs]]
-* [[Docker Tutorial]]
-* [[Création et gestion des branches pull request]]
-* [[Point à voir en Cours]] 
-  * [[Instructions]]
 
 [[Rapport de travail Groupe "THYREL" sprint-1]]
 
