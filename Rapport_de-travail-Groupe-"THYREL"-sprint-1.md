@@ -1,1 +1,1 @@
-Home
+[home]: https://github.com/GinierClasses/teamproject-thyrel-team/wiki
