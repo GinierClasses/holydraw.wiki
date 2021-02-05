@@ -14,9 +14,10 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 Utilisation de C#.
 Création de l'api en suivant [la doc Microsoft](https://docs.microsoft.com/fr-ch/aspnet/core/tutorials/first-web-api?view=aspnetcore-5.0&tabs=visual-studio).
 
-Framework utilisés :
+Framework : 
 - [Entity Framework](https://docs.microsoft.com/en-us/ef/) - Gestion des données
--
+- [newtonsoft](https://www.newtonsoft.com/json) - Séréalisation des JSON
+- [mySqlC#](https://dev.mysql.com/doc/connector-net/en/connector-net-entityframework-core-example.html) - Connection MySql - Entity Framework
 
 #### FRONTED
 Utilisation d'un site web. Il utilisera `React` comme Framework principal.
