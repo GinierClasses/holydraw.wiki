@@ -11,7 +11,6 @@ Si vous voulez récupéré un `Player` avec la `Room` associé (0,1 => 0,1) :
 ```cs
 tc._holyDrawDbContext.Player
   .Include(p => p.Room)
-  .Include(p => p.Tokens)
   .Find(p => p.Id)
 ```
 ```json
