@@ -3,5 +3,6 @@
 * [[Base: React with Typescript]]
 * [[Tuto Recuperation de relation Entity Framework]]
 * [[Tuto : CSS dans React]]
+* [[Visibilité des difficultés]]
 * [[Point à voir en Cours]] 
   * [[Instructions]]
