@@ -9,7 +9,10 @@ public async Task<ActionResult<Player>> Get()
 
 Si vous voulez récupéré un `Player` avec la `Room` associé (0,1 => 0,1) :
 ```cs
-tc._holyDrawDbContext.Player.Include(t => t.Room).Include(t => t.Tokens).OrderBy(t => t.Id).Last();
+tc._holyDrawDbContext.Player
+  .Include(p => p.Room)
+  .Include(p => p.Tokens)
+  .Find(p => p.Id)
 ```
 ```json
 {
@@ -91,5 +94,9 @@ var x = tc._holyDrawDbContext.Player.Include(p => t.Room).Include(p => p.Tokens)
 Et si par exemple vous voulez en + récupéré `Players` de la `Room` : 
 
 ```cs
-tc._holyDrawDbContext.Player.Include(t => t.Room).Include(t => t.Tokens).Include(t => t.Room.Players).OrderBy(t => t.Id).Last();
+tc._holyDrawDbContext.Player
+  .Include(p => p.Room)
+  .Include(p => p.Tokens)
+  .Include(p => p.Room.Players)
+  .Find(p => p.Id)
 ```
