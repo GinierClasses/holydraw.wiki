@@ -1,5 +1,7 @@
 * [[Docker Tutorial]]
 * [[Création et gestion des branches pull request]]
 * [[Base: React with Typescript]]
+* [[Tuto Recuperation de relation Entity Framework]]
+* [[Tuto : CSS dans React]]
 * [[Point à voir en Cours]] 
   * [[Instructions]]
