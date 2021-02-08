@@ -44,7 +44,7 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 
 ## Solutions
 
-* Utilisation les [connecteurs](https://dev.mysql.com/doc/connector-net/en/connector-net-entityframework-core-example.html)
+* Utilisation les [connecteurs - EntityFramework CodeFirst](https://dev.mysql.com/doc/connector-net/en/connector-net-entityframework-core-example.html)
 * Utilisation des Websocket intégrés dans .NETCORE
 * Utilisation de la lib [JSON](https://www.newtonsoft.com/json)
 
