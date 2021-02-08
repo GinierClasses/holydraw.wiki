@@ -23,7 +23,7 @@ Création de l'api en suivant [la doc Microsoft](https://docs.microsoft.com/fr-c
 
 Framework : 
 - [Entity Framework](https://docs.microsoft.com/en-us/ef/) - Gestion des données
-- [newtonsoft](https://www.newtonsoft.com/json) - Séréalisation des JSON
+- [newtonsoft](https://www.newtonsoft.com/json) - Sérialisation des JSON
 - [mySqlC#](https://dev.mysql.com/doc/connector-net/en/connector-net-entityframework-core-example.html) - Connection MySql - Entity Framework
 
 #### FRONTED
@@ -38,18 +38,18 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 
 ## Difficultés rencontrées
 
-* Liée la DB au C#
-* Gérés les websockets
-* Gérés la séréalisation des objects en JSON
+* Lier la DB au C#
+* Gérer les websockets
+* Gérer la sérialisations des objects en JSON
 
 ## Solutions
 
-* Utilisation de la Lib https://dev.mysql.com/doc/connector-net/en/connector-net-entityframework-core-example.html
-* Utilisation des Websocket intégré dans .NETCORE
-* Utilisation de la lib https://www.newtonsoft.com/json
+* Utilisation les [connecteurs](https://dev.mysql.com/doc/connector-net/en/connector-net-entityframework-core-example.html)
+* Utilisation des Websocket intégrés dans .NETCORE
+* Utilisation de la lib [JSON](https://www.newtonsoft.com/json)
 
 ## Conclusion
 
-## Annexe :
+## Annexes :
 * [[Journal de travail sprint 1]]
 * [[Journal de travail retro 1]]
