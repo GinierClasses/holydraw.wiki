@@ -51,7 +51,8 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 
 ## Conclusion
 
-Pour un premier sprint il a été productif malgrè les problèmes d'environement.
+Pour un premier sprint, il a été productif malgré les problèmes d'environnement rencontrés.
+La cohésion de l'équipe était très bonne, tout le monde a participé à son rythme, la communication s'est faite sans problème.
 
 ## Annexes :
 * [[Journal de travail sprint 1]]
