@@ -1,9 +1,21 @@
+*Docker :*
 * [[Docker Tutorial]]
+
+*Github :*
 * [[Création et gestion des branches pull request]]
+
+*React :*
 * [[Base: React with Typescript]]
-* [[Tuto Recuperation de relation Entity Framework]]
 * [[Tuto : CSS dans React]]
+
+*Entity Framework:*
+* [[Tuto Recuperation de relation Entity Framework]]
+
+*Project :*
 * [[Visibilité des difficultés]]
 * [[Application Technologies]]
+
+*Cours :*
+* [[Instructions]]
 * [[Point à voir en Cours]] 
-  * [[Instructions]]
+* [[HolyDraw Idea]]
