@@ -14,6 +14,7 @@
 *Project :*
 * [[Visibilité des difficultés]]
 * [[Application Technologies]]
+* [[BDD and FLUX Schema drawio]]
 
 *Cours :*
 * [[Instructions]]
