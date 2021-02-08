@@ -50,6 +50,8 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 
 ## Conclusion
 
+Pour un premier sprint il a été productif malgrè les problèmes d'environement.
+
 ## Annexes :
 * [[Journal de travail sprint 1]]
 * [[Journal de travail retro 1]]
