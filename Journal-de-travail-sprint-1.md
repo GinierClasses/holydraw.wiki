@@ -4,7 +4,7 @@
 
 ***
 
-## Closed Issues : Dev
+## Closed Issues
 
 * `#4` - **Create REACT-APP Web**
 * `#5` - **Create C# App**
