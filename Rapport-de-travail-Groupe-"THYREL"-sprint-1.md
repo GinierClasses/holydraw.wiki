@@ -8,9 +8,9 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 ## Table des matières
 
 * Doc Technique
-* Difficulté rencontrée
+* Difficultés rencontrées
 * Solutions
-* Conclusions
+* Conclusion
 * Annexe
 
 ## Doc technique
