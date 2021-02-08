@@ -41,7 +41,7 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 * Lier la DB au C#
 * Gérer les websockets
 * Gérer la sérialisations des objects en JSON
-* création de la DB ainsi que du schéma de l'app [[BDD & FLUX Schema drawio]]
+* création de la DB ainsi que du schéma de l'app [[BDD and FLUX Schema drawio]]
 
 ## Solutions
 
