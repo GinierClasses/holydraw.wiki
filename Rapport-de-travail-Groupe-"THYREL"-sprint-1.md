@@ -50,7 +50,7 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 * Utilisation des Websocket intégrés dans .NETCORE
 * Utilisation de la lib [JSON](https://www.newtonsoft.com/json)
 
-## Conclusion
+## Conclusion 🔚
 
 Pour un premier sprint, il a été productif malgré les problèmes d'environnement rencontrés.
 La cohésion de l'équipe était très bonne, tout le monde a participé à son rythme, la communication s'est faite sans problème.
