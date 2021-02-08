@@ -5,7 +5,7 @@ Application qui reprend le concept du téléphone arabe, en y intégrant du dess
 Il sera indispensable d'utiliser des Frameworks ainsi qu'une bonne gestion du Flux.
 Voici d'où vient notre [inspiration](https://garticphone.com/).
 
-## Table des matières
+## Table des matières 🧾
 
 * Doc Technique
 * Difficultés rencontrées
@@ -13,11 +13,11 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 * Conclusion
 * Annexe
 
-## Doc technique
+## Doc technique 💻
 
 ### Framework:
  
-#### BACKEND
+#### BACKEND 
 Utilisation de C#.
 Création de l'api en suivant [la doc Microsoft](https://docs.microsoft.com/fr-ch/aspnet/core/tutorials/first-web-api?view=aspnetcore-5.0&tabs=visual-studio).
 
@@ -34,16 +34,17 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 - [rsuits](https://rsuitejs.com/) - Interface utilisateur
 - [emotion](https://emotion.sh/docs/introduction) - Permet de faire du `CSS` sans `CSS`
 
-### Conception :
+### Conception 💡
 
-## Difficultés rencontrées
+* Création de la DB ainsi que du schéma de l'app [[BDD and FLUX Schema drawio]]
+
+## Difficultés rencontrées ⚔
 
 * Lier la DB au C# 🔗
 * Gérer les websockets 
 * Gérer la sérialisations des objects en JSON 
-* création de la DB ainsi que du schéma de l'app [[BDD and FLUX Schema drawio]]
 
-## Solutions
+## Solutions 🔨
 
 * Utilisation des [connecteurs - EntityFramework CodeFirst](https://dev.mysql.com/doc/connector-net/en/connector-net-entityframework-core-example.html)
 * Utilisation des Websocket intégrés dans .NETCORE
