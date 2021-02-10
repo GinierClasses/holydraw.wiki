@@ -15,6 +15,7 @@
 * [[Visibilité des difficultés]]
 * [[Application Technologies]]
 * [[BDD and FLUX Schema drawio]]
+* [voir le projet sur vscode](https://github1s.com/GinierClasses/teamproject-thyrel-team)
 
 *Cours :*
 * [[Instructions]]
