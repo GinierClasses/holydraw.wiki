@@ -10,6 +10,7 @@
 
 *Entity Framework:*
 * [[Tuto Recuperation de relation Entity Framework]]
+* [[Tuto : Edit d'une table avec EntityFramework]]
 
 *Project :*
 * [[Visibilité des difficultés]]
