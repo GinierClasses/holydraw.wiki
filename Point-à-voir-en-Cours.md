@@ -1,4 +1,5 @@
-* faire le "refinement" (grooming qoqa)
+* [x] faire le "refinement" (grooming qoqa)
+* [x] comment on vas géré les settings de la Room
 
 
 
