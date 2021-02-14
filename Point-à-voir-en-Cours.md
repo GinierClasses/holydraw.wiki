@@ -1,5 +1,9 @@
 * [x] faire le "refinement" (grooming qoqa)
-* [x] comment on vas géré les settings de la Room
+* [ ] comment on vas géré les settings de la Room
+* [ ] luca pas présent
+* [ ] parler des tests
+* [ ] ticket pour test
+* [ ] ticket pour autres pages
 
 
 
