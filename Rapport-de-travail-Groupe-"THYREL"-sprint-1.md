@@ -58,3 +58,4 @@ La cohésion de l'équipe était très bonne, tout le monde a participé à son 
 ## Annexes :
 * [[Journal de travail sprint 1]]
 * [[Journal de travail retro 1]]
+* Velocité [Story point](https://docs.google.com/spreadsheets/d/136NMh6KzaPNEnnRcrg0ePE6v1GuflSxzlXknB09pG4M/edit?usp=sharing)
