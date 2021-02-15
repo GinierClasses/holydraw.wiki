@@ -15,7 +15,7 @@ verbe: message de commit
 ### Exemple 
 
 ```
-feature: Ajout du code incroyable
+feat: Ajout du code incroyable
 
 - Premier truc incroyable de ouf
 - Vraiment incroyable ça dis donc
