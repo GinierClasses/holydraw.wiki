@@ -30,6 +30,6 @@ Links
 * [[Point à voir en Cours]] 
 * [[HolyDraw Idea]]
 
-*JWT token: "
+*JWT token: *
 * https://www.c-sharpcorner.com/article/authentication-and-authorization-in-asp-net-5-with-jwt-and-swagger/
 * https://jasonwatmore.com/post/2018/08/14/aspnet-core-21-jwt-authentication-tutorial-with-example-api
