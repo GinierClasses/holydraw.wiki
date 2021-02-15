@@ -39,6 +39,7 @@ add: Rajout des commentaires
 | wip:              | `work in progress` | Ajout de code qui ne fonctionne pas encore, mais qui est en train d'être travaillé |
 | ref:              | `refactor`         | Modification du code qui ne change pas la fonctionnalité du projet                 |
 | fix:              | `fix`              | Correction d'un bug sur le projet                                                  |
+| hotfix:           | `hotfix`           | Modification urgente d'un bug, pas de pull request necessaire pour merger          |
 | doc:              | `documentation`    | Rajout de documentation (Readme, etc...)                                           |
 | style:            | `stylize`          | Changement du code purement estéthique (Retours à la ligne, indentation, etc...)   |
 | perf:             | `performance`      | Rajout de code améliorant la performance du projet                                 |
