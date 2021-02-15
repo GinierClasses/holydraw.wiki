@@ -10,6 +10,7 @@ verbe: message de commit
 - Précision 1
 - Précision 2
     - Sous-précision 2.1
+...
 ```
 
 ### Exemple 
