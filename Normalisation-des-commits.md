@@ -48,4 +48,4 @@ addition: Rajout des commentaires
 
 Ce format de commit doit de préférence être respecté, ceci permet d'avoir un historique plus propre et ou on se retrouve plus facilement. On peut également trouver des commits précis plus facilement.
 
-Si des gens ne le respectent pas, carton rouge 😛
+Si des gens ne le respectent pas, ticket rouge 😛
