@@ -24,7 +24,7 @@ feat: Ajout du code incroyable
  **OU**
 
 ```
-addition: Rajout des commentaires
+add: Rajout des commentaires
 ```
 ---
 
