@@ -62,6 +62,15 @@ docker container prune -f
 docker-compose down
 ```
 
+## Reload de la DB
+
+Un script a été mis en place pour le faire simplement. Quand vous êtes dans le dossier du projet lancez la commande 
+```
+./reload-db.sh
+```
+
+Quand le questionnaire vous demande si vous êtes sur de lancer la commande, tapez `y` puis enter.
+
 ## Infos supplémentaires
 
 Des fois les erreurs sont causées du au ports qui ont été mis dans le docker-compose.yml. Si un de vos containers ne veut pas démarrer essayez de changer le port de celui-ci dans `docker-compose.yml`.
