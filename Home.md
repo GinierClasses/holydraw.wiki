@@ -9,6 +9,7 @@ Links
 
 *Github :*
 * [[Création et gestion des branches pull request]]
+* [[Normalisation des commits]]
 
 *React :*
 * [[Base: React with Typescript]]
@@ -23,7 +24,6 @@ Links
 * [[Application Technologies]]
 * [[BDD and FLUX Schema drawio]]
 * [voir le projet sur vscode](https://github1s.com/GinierClasses/teamproject-thyrel-team)
-* [[Normalisation des commits]]
 
 *Cours :*
 * [[Instructions]]
