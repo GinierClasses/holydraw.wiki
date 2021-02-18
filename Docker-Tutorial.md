@@ -50,11 +50,13 @@ docker ps -a
 docker rm <nom de l'image>
 ```
 
-### Supprimer tout le containers docker inactifs
+### Supprimer tout les containers docker inactifs
 
 ```
-docker container prune -f
+docker system prune -a -f --volumes
 ```
+
+**/!\** : Attention cette commande efface **tout**.
 
 ### Désactiver les containers du docker-compose.yml (A FAIRE DANS LE DOSSIER DU PROJET)
 
