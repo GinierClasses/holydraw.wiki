@@ -56,7 +56,7 @@ docker rm <nom de l'image>
 docker system prune -a -f --volumes
 ```
 
-**/!\** : Attention cette commande efface **tout**.
+/!\ : Attention cette commande efface **tout** ce qui est arrêté.
 
 ### Désactiver les containers du docker-compose.yml (A FAIRE DANS LE DOSSIER DU PROJET)
 
