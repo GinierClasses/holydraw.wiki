@@ -1,4 +1,10 @@
-## Table des matières
+## Table des matières 🧾
+
+* Doc Technique
+* Difficultés rencontrées
+* Solutions
+* Conclusion
+* Annexe
 
 ## Doc technique
 * Framework
