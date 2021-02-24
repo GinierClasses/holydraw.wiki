@@ -1,3 +1,5 @@
+# HolyDraw 👨‍🎨
+
 ## Table des matières 🧾
 
 * Doc Technique
@@ -6,25 +8,25 @@
 * Conclusion
 * Annexe
 
-## Doc technique
+## Doc technique 💻
 * Framework
-Pas de nouveau Framework.
+  * Pas de nouveau Framework.
 
-* Conception
-Ajout de l'authentification dans les controlleurs.
-Pas de moyen intégré par Dotnet trouvé, donc un truc custom à mettre dans chaque controller.
+* Conception 💡
+  * Ajout de l'authentification dans les controlleurs.
+  * Pas de moyen intégré par Dotnet trouvé, donc un truc custom à mettre dans chaque controller.
 
-## Difficultés rencontrées
-1) Il y a beaucoup de problème, notamenent avec les websocket et leur déconnexion .
-2) Il a des problèmes avec les connexion à la BDD qui crash parfois, ce qui crée de gros problème.
-3) Bug dans les tests inconnu.
+## Difficultés rencontrées ⚔
+1) Il y a beaucoup de problèmes, notamment avec les websockets et leurs déconnexions.
+2) Il a des problèmes avec les connexions à la BDD qui crash parfois, ce qui créer de gros problèmes.
+3) Bug dans les tests inconnus.
 
-## Solutions
-1) Vérifié que le User ne c'est pas reconnecter avant de le déconnecter.
+## Solutions 🔨
+1) Vérifier que le User ne s'est pas reconnecté avant de le déconnecter.
 2) Prochain sprint.
-3) Destruction de la PR problèmatique et remplacement.
+3) Destruction de la PR problématique et remplacement.
 
-## Conclusion
+## Conclusion 🔚
 Sprint plus calme que celui du passé.
 
 ## Annexe :
