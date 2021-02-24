@@ -30,6 +30,6 @@
 Sprint plus calme que celui du passé.
 
 ## Annexe :
-* Journal de travail sprint
-* Journal de travail retro
+* Journal de travail sprint 2
+* Journal de travail retro 2
 * Velocité Story point
