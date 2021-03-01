@@ -30,6 +30,5 @@
 Sprint plus calme que celui du passé.
 
 ## Annexe :
-* [[Journal de travail sprint 2]]
-* [[Journal de travail retro 2]]
+* [[RETRO 2]]
 * Velocité [Story point](https://docs.google.com/spreadsheets/d/136NMh6KzaPNEnnRcrg0ePE6v1GuflSxzlXknB09pG4M/edit?usp=sharing)
