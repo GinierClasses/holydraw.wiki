@@ -20,7 +20,6 @@
 1) Il y a beaucoup de problèmes, notamment avec les websockets et leurs déconnexions.
 2) Il a des problèmes avec les connexions à la BDD qui crash parfois, ce qui créer de gros problèmes.
 3) Bug dans les tests inconnus.
-4) 
 
 ## Solutions 🔨
 1) Vérifier que le User ne s'est pas reconnecté avant de le déconnecter.
