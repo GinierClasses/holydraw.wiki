@@ -55,7 +55,6 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 Pour un premier sprint, il a été productif malgré les problèmes d'environnement rencontrés.
 La cohésion de l'équipe était très bonne, tout le monde a participé à son rythme, la communication s'est faite sans problème.
 
-## Annexes :
-* [[Journal de travail sprint 1]]
-* [[Journal de travail retro 1]]
+## Annexes 
+* [[RETRO 1]]
 * Velocité [Story point](https://docs.google.com/spreadsheets/d/136NMh6KzaPNEnnRcrg0ePE6v1GuflSxzlXknB09pG4M/edit?usp=sharing)
