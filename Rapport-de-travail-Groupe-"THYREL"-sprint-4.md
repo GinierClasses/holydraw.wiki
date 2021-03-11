@@ -1,5 +1,9 @@
 ## Table des matières
 
+## Objectif
+
+Crée le composant du dessin
+
 ## Doc technique
 * Framework
 
