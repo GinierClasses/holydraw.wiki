@@ -1,17 +1,56 @@
-## Table des matières
+# HolyDraw 👨‍🎨
 
-## Doc technique
-* Framework
+Application qui reprend le concept du téléphone arabe, en y intégrant du dessin 🎨.
 
-* Conception
+Il sera indispensable d'utiliser des Frameworks ainsi qu'une bonne gestion du Flux.
+Voici d'où vient notre [inspiration](https://garticphone.com/).
 
-## Difficultés rencontrées
+## Table des matières 🧾
 
-## Solutions
+* Doc Technique
+* Difficultés rencontrées
+* Solutions
+* Conclusion
+* Annexe
 
-## Conclusion
+## Doc technique 💻
 
-## Annexe :
-* Journal de travail sprint
+### Framework:
+ 
+#### BACKEND 
+Utilisation de C#.
+Création de l'api en suivant [la doc Microsoft](https://docs.microsoft.com/fr-ch/aspnet/core/tutorials/first-web-api?view=aspnetcore-5.0&tabs=visual-studio).
 
-* Journal de travail retro
+Framework : 
+- [Entity Framework](https://docs.microsoft.com/en-us/ef/) - Gestion des données, permet de communiquer avec la BD via LinQ avec des relations définit.
+- [newtonsoft](https://www.newtonsoft.com/json) - Sérialisation des JSON, permet d'évité les boucles infini et offre une meilleur options de formattage (lowercase).
+- [Pomelo](https://github.com/PomeloFoundation/Pomelo.EntityFrameworkCore.MySql) - Connection à la BDD MySql, s'ajoute à Entity Framework et lui permet d'envoyé des requêtes pour du MySQL.
+
+#### FRONTED
+Utilisation d'un site web. Il utilisera `React` comme Framework principal.
+
+- [React](https://fr.reactjs.org/) - Permet de crée des interface interactive, offre de nombreuse possibilité pour géré les données et faire réagir l'interface en fonction de celle-ci.
+- [react-router-dom](https://reactrouter.com/web/guides/quick-start) - Permet de crée une "Fake navigation" interne à l'App react en évitant de crée plusieurs fichier HTML.
+- [rsuits](https://rsuitejs.com/) - Library de Styles qui offre des styles prédéfinit
+- [emotion](https://emotion.sh/docs/introduction) - Permet de faire du `CSS` sans fichier `CSS` dans nos composant `React`.
+
+### Conception 💡
+
+* Création de la DB ainsi que du schéma de l'app [[BDD and FLUX Schema drawio]]
+
+## Difficultés rencontrées ⚔
+
+* faire des tests pour les controllers
+
+## Solutions 🔨
+
+* création homemade pour fake le websocketHandler
+
+## Conclusion 🔚
+
+Pour un premier sprint, il a été productif malgré les problèmes d'environnement rencontrés.
+La cohésion de l'équipe était très bonne, tout le monde a participé à son rythme, la communication s'est faite sans problème.
+
+## Annexes 
+*
+* Velocité [Story point](https://docs.google.com/spreadsheets/d/136NMh6KzaPNEnnRcrg0ePE6v1GuflSxzlXknB09pG4M/edit?usp=sharing)
