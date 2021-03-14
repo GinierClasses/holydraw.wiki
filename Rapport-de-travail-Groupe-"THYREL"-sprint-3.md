@@ -52,5 +52,6 @@ Pour un premier sprint, il a été productif malgré les problèmes d'environnem
 La cohésion de l'équipe était très bonne, tout le monde a participé à son rythme, la communication s'est faite sans problème.
 
 ## Annexes 
-*
+* [[RETRO 3]]
+* [[REVIEW 3]]
 * Velocité [Story point](https://docs.google.com/spreadsheets/d/136NMh6KzaPNEnnRcrg0ePE6v1GuflSxzlXknB09pG4M/edit?usp=sharing)
