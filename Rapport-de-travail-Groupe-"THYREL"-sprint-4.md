@@ -2,7 +2,8 @@
 
 ## Objectif
 
-Crée le composant du dessin
+* Crée le composant du dessin
+* Faire la step : écrire une phrase, désiner la phrase
 
 ## Doc technique
 * Framework
