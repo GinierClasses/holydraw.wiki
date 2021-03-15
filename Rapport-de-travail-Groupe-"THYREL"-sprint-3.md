@@ -41,10 +41,16 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 ## Difficultés rencontrées ⚔
 
 * faire des tests pour les controllers
+* start session : connexion aux websocket (alex)
+* album player list : scrollbar horizontale (alex)
+* firefox n'affichait pas correctement les composants
 
 ## Solutions 🔨
 
 * création homemade pour fake le websocketHandler
+* analyse plus approfondie du code (alex)
+* trouver les variables nécessaires pour la barre horizontale (alex)
+* comparaison avec google chrome (éléments manquants)
 
 ## Conclusion 🔚
 
