@@ -44,6 +44,7 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 * start session : connexion aux websocket (alex)
 * album player list : scrollbar horizontale (alex)
 * firefox n'affichait pas correctement les composants
+* comprendre le process après la réception du websocket depuis le backend au frontend (luca)
 
 ## Solutions 🔨
 
@@ -51,6 +52,7 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 * analyse plus approfondie du code (alex)
 * trouver les variables nécessaires pour la barre horizontale (alex)
 * comparaison avec google chrome (éléments manquants)
+* poser des questions à l'équipe après les essais (luca)
 
 ## Conclusion 🔚
 
