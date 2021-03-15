@@ -5,6 +5,8 @@ Nous avons réalisé une review globale en effectuant une présentation slides e
 * [maggiolo: Logique du kick](https://docs.google.com/presentation/d/1p-LSbpiXU1wHqaDJVL-6HrsFGV67Y3wblQBq76JGK6w/edit#slide=id.gc774bfb9b6_0_0)
 * [tacticsCH : BDD avec Docker & Game start](https://docs.google.com/presentation/d/1uzzhI5uTMgoa7OiuuH1nrKOvbhcJOPDIPQZUrMSEs-E/edit#slide=id.p) 
 
+## Issues clôturées
+* Disponible [ici](https://github.com/GinierClasses/teamproject-thyrel-team/milestone/3?closed=1)
 
 ## Issues reportées au prochain sprint
 * handle `onSave` on start page (tacticsCH)
