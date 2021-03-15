@@ -17,7 +17,7 @@ Nous avons réalisé une review globale en effectuant une présentation slides e
 * Create `EditSettingsGame` controller
 
 
-## Issues abandonnées
+## Issues abandonnées (temporairement)
 * Backend: Include `CodeFirst` in EntityFramework
 
 ## Issues créées pour le prochain sprint
