@@ -1,3 +1,10 @@
+## ⚠ Points améliorés du sprint 2 :
+- Luca a mieux participé !
+- Les rendez-vous du jeudi n'ont pas été manqués
+- La structure du projet a été améliorée
+
+---------
+
 ## Retro du sprint 3 ! 🙌
 
 -----------
