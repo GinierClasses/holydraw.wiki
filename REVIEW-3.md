@@ -6,8 +6,23 @@ Nous avons réalisé une review globale en effectuant une présentation slides e
 * [tacticsCH : BDD avec Docker & Game start](https://docs.google.com/presentation/d/1uzzhI5uTMgoa7OiuuH1nrKOvbhcJOPDIPQZUrMSEs-E/edit#slide=id.p) 
 
 
-Issues reportées au prochain sprint : 
+## Issues reportées au prochain sprint
+* handle `onSave` on start page (tacticsCH)
+* add default random `username` (villou)
+* create session provider (melvynx)
+* make loby responsive (tacticsCH)
+* ElementController get previous elements (backlog)
+* Create `EditSettingsGame` controller
 
-Issues abandonnées :
 
-Issues créées pour le prochain sprint : 
+## Issues abandonnées
+* Backend: Include `CodeFirst` in EntityFramework
+
+## Issues créées pour le prochain sprint
+* Identifier son propre compte sur le PlayerList
+* When all player left a Room, the room will be finished
+* Put new page loading circle
+* Switch to drawing page after every player finished their first sentences
+* Create drawing page
+* Create the drawing component
+* Add RoomController post test
