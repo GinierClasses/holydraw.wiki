@@ -5,6 +5,8 @@ Application qui reprend le concept du téléphone arabe, en y intégrant du dess
 Il sera indispensable d'utiliser des Frameworks ainsi qu'une bonne gestion du Flux.
 Voici d'où vient notre [inspiration](https://garticphone.com/).
 
+## Objectif
+
 ## Table des matières 🧾
 
 * Doc Technique
