@@ -7,6 +7,8 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 
 ## Objectif
 
+* Création de la Page de Lobby propre
+
 ## Table des matières 🧾
 
 * Doc Technique
