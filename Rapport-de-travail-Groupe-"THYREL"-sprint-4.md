@@ -23,10 +23,6 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 
 [[Doc technique 💻]]
 
-### Conception 💡
-
-* Création de la DB ainsi que du schéma de l'app [[BDD and FLUX Schema drawio]]
-
 ## Difficultés rencontrées ⚔
 
 * 
