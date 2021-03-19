@@ -19,4 +19,4 @@
 ------
 ## ⚠ Points retenus : 
 
-- 
+- Melvyn doit faire + de ticket et mieux partagé le travail
