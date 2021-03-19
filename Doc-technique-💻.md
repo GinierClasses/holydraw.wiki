@@ -19,3 +19,7 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 - [react-router-dom](https://reactrouter.com/web/guides/quick-start) - Permet de crée une "Fake navigation" interne à l'App react en évitant de crée plusieurs fichier HTML.
 - [rsuits](https://rsuitejs.com/) - Library de Styles qui offre des styles prédéfinit
 - [emotion](https://emotion.sh/docs/introduction) - Permet de faire du `CSS` sans fichier `CSS` dans nos composant `React`.
+
+### Conception 💡
+
+* Création de la DB ainsi que du schéma de l'app [[BDD and FLUX Schema drawio]]
