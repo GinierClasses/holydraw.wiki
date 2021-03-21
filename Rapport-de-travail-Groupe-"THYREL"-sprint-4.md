@@ -38,4 +38,6 @@ On commence à travaillé sur du concret ce qui donne de la motivation.
 Une rétro top faite en classe qui à motivé les troupes.
 
 ## Annexes 
+* [[RETRO 4]]
+* [[REVIEW 4]]
 * Velocité [Story point](https://docs.google.com/spreadsheets/d/136NMh6KzaPNEnnRcrg0ePE6v1GuflSxzlXknB09pG4M/edit?usp=sharing)
