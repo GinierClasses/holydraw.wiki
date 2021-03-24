@@ -25,11 +25,11 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 
 ## Difficultés rencontrées ⚔
 
-* 
+* librairie de style rsuite qui ne gère pas le responsive
 
 ## Solutions 🔨
 
-* 
+* remplacement par material-ui
 
 ## Conclusion 🔚
 
