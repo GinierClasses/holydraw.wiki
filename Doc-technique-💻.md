@@ -17,8 +17,7 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 
 - [React](https://fr.reactjs.org/) - Permet de crée des interface interactive, offre de nombreuse possibilité pour géré les données et faire réagir l'interface en fonction de celle-ci.
 - [react-router-dom](https://reactrouter.com/web/guides/quick-start) - Permet de crée une "Fake navigation" interne à l'App react en évitant de crée plusieurs fichier HTML.
-- [rsuits](https://rsuitejs.com/) - Library de Styles qui offre des styles prédéfinit
-- [emotion](https://emotion.sh/docs/introduction) - Permet de faire du `CSS` sans fichier `CSS` dans nos composant `React`.
+- [Material-UI](https://material-ui.com/) - Library de style qui offre une multitude de composant. Permet de géré le theme de l'application et tous les styles.
 
 ### Conception 💡
 
