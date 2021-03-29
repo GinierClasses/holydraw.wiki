@@ -7,7 +7,7 @@
 
 -----------
 
-|Members|Went Well|Was Bad|Continue|To improve|
+|Members|Went Well|Was Bad|Improve|Note Moral|
 |-------|---------|----------|----------|----------|
 
 
