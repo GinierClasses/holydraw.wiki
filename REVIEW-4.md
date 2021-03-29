@@ -1,7 +1,7 @@
 Petite review graphique [ici]()
 
 ## Issues clôturées 🚫
-* Disponible [ici](https://github.com/GinierClasses/teamproject-thyrel-team/milestone/4?closed=1)
+* Disponible [ici](https://docs.google.com/presentation/d/1XWKLEcVhr06RZ4onlQKz8_d8RkAJpkRVQjg4l3o4yII/edit?usp=sharing)
 
 ## Issues reportées au prochain sprint 🔜
 * [Create Write page](https://github.com/GinierClasses/teamproject-thyrel-team/issues/212) (Villou)
