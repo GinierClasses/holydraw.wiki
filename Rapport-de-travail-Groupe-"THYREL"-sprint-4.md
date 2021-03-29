@@ -7,9 +7,9 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 
 ## Objectif
 
-* Crée le composant du dessin
-* Faire la step : écrire une phrase, désiner la phrase
-* Faire des design mobile et adapté le code
+* Créer le composant du dessin
+* Faire la step : écrire une phrase, dessiner la phrase, décrire le dessin...
+* Faire des design mobile et adapter le code
 
 ## Table des matières 🧾
 
@@ -26,7 +26,7 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 ## Difficultés rencontrées ⚔
 
 * librairie de style rsuite qui ne gère pas le responsive
-* composant draw a save ligne par ligne
+* composant draw à save ligne par ligne
 
 ## Solutions 🔨
 
