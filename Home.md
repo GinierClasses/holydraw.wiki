@@ -1,7 +1,9 @@
 Welcome to the teamproject-thyrel-team wiki! 👻
 
-# Docs :
+# Docs : 
 
+### *TODO :*
+* [[Point à voir en Cours]] 
 
 ### *Github :*
 * [[Création et gestion des branches pull request]]
@@ -26,7 +28,6 @@ Welcome to the teamproject-thyrel-team wiki! 👻
 
 ### *Cours :*
 * [[Instructions]]
-* [[Point à voir en Cours]] 
 * [[HolyDraw Idea]]
 * *Liens rétro :*
   * https://retromat.org/
