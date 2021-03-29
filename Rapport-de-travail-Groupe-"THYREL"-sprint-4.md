@@ -33,9 +33,8 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 
 ## Conclusion 🔚
 
-Le sprint à été productif.
-On commence à travaillé sur du concret ce qui donne de la motivation.
-Une rétro top faite en classe qui à motivé les troupes.
+* Le sprint à été productif.
+* ??
 
 ## Annexes 
 * [[RETRO 4]]
