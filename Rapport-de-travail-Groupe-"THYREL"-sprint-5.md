@@ -7,9 +7,7 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 
 ## Objectif
 
-* Créer le composant du dessin
-* Faire la step : écrire une phrase, dessiner la phrase, décrire le dessin...
-* Faire des design mobile et adapter le code
+* faire le flux de la partie jusqu'aux book
 
 ## Table des matières 🧾
 
