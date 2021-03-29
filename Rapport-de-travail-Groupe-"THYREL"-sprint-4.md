@@ -26,10 +26,12 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 ## Difficultés rencontrées ⚔
 
 * librairie de style rsuite qui ne gère pas le responsive
+* composant draw a save ligne par ligne
 
 ## Solutions 🔨
 
 * remplacement par material-ui
+* sauvegarde uniquement par url en base 64
 
 ## Conclusion 🔚
 
