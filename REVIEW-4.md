@@ -4,7 +4,7 @@ Petite review graphique [ici]()
 * Disponible [ici](https://github.com/GinierClasses/teamproject-thyrel-team/milestone/4?closed=1)
 
 ## Issues reportées au prochain sprint 🔜
-* [Create Write page](https://github.com/GinierClasses/teamproject-thyrel-team/issues/212) Villou
+* [Create Write page](https://github.com/GinierClasses/teamproject-thyrel-team/issues/212) (Villou)
 * [On Finish an element send Socket to informe new player finish](https://github.com/GinierClasses/teamproject-thyrel-team/issues/202) (Melvynx)
 
 ## Issues abandonnées (temporairement) 🚮
