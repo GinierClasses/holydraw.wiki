@@ -3,3 +3,4 @@
 * ajouté des pseudos et des phrase de début aléatoire par default 
 * faire un mode "Phrase beaucoup trop longue"
 * pouvoir regenerer le token de la room
+* ajouter des easter-egg (Mcdo R)
