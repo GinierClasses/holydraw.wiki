@@ -27,7 +27,6 @@ Welcome to the teamproject-thyrel-team wiki! 👻
 * [voir le projet sur vscode](https://github1s.com/GinierClasses/teamproject-thyrel-team)
 
 ### *Cours :*
-* [[Instructions]]
 * [[HolyDraw Idea]]
 * *Liens rétro :*
   * https://retromat.org/
