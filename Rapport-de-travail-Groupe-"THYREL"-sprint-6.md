@@ -7,22 +7,34 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 
 ## Objectif
 
-* Faire la page du Book et sa logique
+* Faire la page du Book et toute sa logique
 
-## Table des matières
+## Table des matières 🧾
 
-## Doc technique
-* Framework
+* Doc Technique
+* Difficultés rencontrées
+* Solutions
+* Conclusion
+* Annexe
 
-* Conception
+## Doc technique 💻
 
-## Difficultés rencontrées
+[[Doc technique 💻]]
 
-## Solutions
+## Difficultés rencontrées ⚔
 
-## Conclusion
+* 
 
-## Annexe :
-* Journal de travail sprint
+## Solutions 🔨
 
-* Journal de travail retro
+* 
+
+## Conclusion 🔚
+
+* Le sprint à été productif.
+* ??
+
+## Annexes 
+* [[RETRO 6]]
+* [[REVIEW 6]]
+* Velocité [Story point](https://docs.google.com/spreadsheets/d/136NMh6KzaPNEnnRcrg0ePE6v1GuflSxzlXknB09pG4M/edit?usp=sharing)
