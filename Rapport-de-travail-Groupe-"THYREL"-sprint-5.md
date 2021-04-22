@@ -32,7 +32,7 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 ## Conclusion 🔚
 
 * Le sprint à été productif.
-* ??
+* Grâce aux vacances, nous avons eu deux semaines de plus pour ce sprint.
 
 ## Annexes 
 * [[RETRO 5]]
