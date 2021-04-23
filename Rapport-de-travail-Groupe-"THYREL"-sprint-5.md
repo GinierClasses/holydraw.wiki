@@ -23,16 +23,22 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 
 ## Difficultés rencontrées ⚔
 
-* 
+* 1: Deployé l'application sur un server en ligne. Il a fallu choisir le bon hébérgeur
+* 2: setup HTTPS sur le server
+* 3: setup la BDD sur le server
 
 ## Solutions 🔨
 
-* 
+* 1: Deploy sur digital ocean le server c# (sprint-5) puis la bdd sur digital ocean (sprint-6)
+* 2: utilisation de nginx et d'un certificat gratuit
+* 3: utilisation de azure en attendant le prochain sprint
 
 ## Conclusion 🔚
 
 * Le sprint à été productif.
 * Grâce aux vacances, nous avons eu deux semaines de plus pour ce sprint.
+* Nous avons pus nous heurter au deployement et découvrir des bug lié
+* On a aussi pris le temps de repenser notre charte graphique
 
 ## Annexes 
 * [[RETRO 5]]
