@@ -5,3 +5,4 @@
 * ajouter des easter-egg (Mcdo R)
 * Avoir une couleur "?" où on aura une couleur aléatoire
 * Pour la waiting page = avoir quelque chose pour patienter (exemple site melvyn)
+* Pouvoir mettre des images venant de la galery / photo
