@@ -9,6 +9,7 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 
 * Faire la page du Book et toute sa logique
 * Refactor le design de l'app
+* Deploy bdd sur digital ocean 
 
 ## Table des matières 🧾
 
