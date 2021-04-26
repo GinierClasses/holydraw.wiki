@@ -33,3 +33,7 @@ Nous avons réalisé une review globale en effectuant une présentation slides e
 * [Create the RandomColor on ColorPicker ](https://github.com/GinierClasses/holydraw/issues/294)
 * [Add the React Color Picker on component](https://github.com/GinierClasses/holydraw/issues/293)
 * [Update styles of Start and Write page (StartForm))](https://github.com/GinierClasses/holydraw/issues/286)
+* [Update the CurrentAlbumId of Session](https://github.com/GinierClasses/holydraw/issues/297)
+* [Create the AlbumSlider](https://github.com/GinierClasses/holydraw/issues/296)
+* [Update the BookDrawingElement](https://github.com/GinierClasses/holydraw/issues/298)
+* [Change BookSentenceElement Layout](https://github.com/GinierClasses/holydraw/issues/295)
