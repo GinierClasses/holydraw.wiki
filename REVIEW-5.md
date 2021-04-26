@@ -24,3 +24,5 @@ Nous avons réalisé une review globale en effectuant une présentation slides e
 * [Create the RestartSession controller](https://github.com/GinierClasses/holydraw/issues/284)
 * [Update style of HomePage](https://github.com/GinierClasses/holydraw/issues/282)
 * [Bug: les buttons ne ce cliquent pas toujours](https://github.com/GinierClasses/holydraw/issues/279)
+* [Let the possibilities to add only one point on the canvas](https://github.com/GinierClasses/holydraw/issues/288)
+* [Try to Update Draw component to match with ANY width with the same Ratio](https://github.com/GinierClasses/holydraw/issues/287)
