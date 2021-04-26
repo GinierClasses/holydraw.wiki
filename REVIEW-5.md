@@ -17,3 +17,9 @@ Nous avons réalisé une review globale en effectuant une présentation slides e
 
 ## Issues créées pour le prochain sprint 🆕
 * [Create the PrevAlbum() controller](https://github.com/GinierClasses/holydraw/issues/264)
+* [Try to Update Draw component to match with ANY width with the same Ratio](https://github.com/GinierClasses/holydraw/issues/287)
+* [Update styles of Start and Write page](https://github.com/GinierClasses/holydraw/issues/286)
+* [Update styles of components](https://github.com/GinierClasses/holydraw/issues/285)
+* [Create the RestartSession controller](https://github.com/GinierClasses/holydraw/issues/284)
+* [Update style of HomePage](https://github.com/GinierClasses/holydraw/issues/282)
+* [Bug: les buttons ne ce cliquent pas toujours](https://github.com/GinierClasses/holydraw/issues/279)
