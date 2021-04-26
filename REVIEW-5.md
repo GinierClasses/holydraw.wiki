@@ -2,7 +2,7 @@ Nous avons réalisé une review globale en effectuant une présentation slides e
 
 * villou: [WritePage, BookDrawingElement, JoinByLink](https://docs.google.com/presentation/d/1GnjK6YZlla0GdLvOHo-f6J-EFB4xRmiAIISeuB0-Vls/edit?usp=sharing)
 * melvynx: [Deploy & Design](https://docs.google.com/presentation/d/1gsQjfOLH1QZSmoDJVV3c90BSGuMOco71sh1UKWgAuU0/edit?usp=sharing)
-* maggiolo: []()
+* maggiolo: [BookSentenceElement, Save, Redirection, BookPage](https://docs.google.com/presentation/d/15-8x_55p0da4PUgQJFDKLNeTPdlduYx0Ie7Je3VpFB8/edit?usp=sharing)
 * tacticsCH : [WaitingBookPage, Modal on Kick, DrawingPage](https://docs.google.com/presentation/d/1KwyJO78kkOtQean1cC-cilvzvaHIZ54FtfUX98iUuKM/edit?usp=sharing) 
 
 ## Issues clôturées 🚫
