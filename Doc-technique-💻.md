@@ -22,4 +22,4 @@ Utilisation d'un site web. Il utilisera `React` comme Framework principal.
 ### Conception 💡
 
 * Création de la DB ainsi que du schéma de l'app [[BDD and FLUX Schema drawio]]
-* [Maquette du projet](https://www.figma.com/file/XG2uEP574tKlwZJa3wYTvc/Screens?node-id=0%3A1)
+* [DESIGN : Maquette du projet](https://www.figma.com/file/XG2uEP574tKlwZJa3wYTvc/Screens?node-id=0%3A1)
