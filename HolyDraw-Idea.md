@@ -4,3 +4,4 @@
 * pouvoir regenerer le token de la room
 * ajouter des easter-egg (Mcdo R)
 * Avoir une couleur "?" où on aura une couleur aléatoire
+* Pour la waiting page = avoir quelque chose pour patienter (exemple site melvyn)
