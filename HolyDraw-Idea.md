@@ -3,3 +3,4 @@
 * faire un mode "Phrase beaucoup trop longue"
 * pouvoir regenerer le token de la room
 * ajouter des easter-egg (Mcdo R)
+* Avoir une couleur "?" où on aura une couleur aléatoire
