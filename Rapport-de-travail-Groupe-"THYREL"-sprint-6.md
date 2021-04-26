@@ -8,6 +8,7 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 ## Objectif
 
 * Faire la page du Book et toute sa logique
+* Refactor le design de l'app
 
 ## Table des matières 🧾
 
