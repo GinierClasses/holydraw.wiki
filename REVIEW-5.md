@@ -3,7 +3,7 @@ Nous avons réalisé une review globale en effectuant une présentation slides e
 * villou: [WritePage, BookDrawingElement, JoinByLink](https://docs.google.com/presentation/d/1GnjK6YZlla0GdLvOHo-f6J-EFB4xRmiAIISeuB0-Vls/edit?usp=sharing)
 * melvynx: [Deploy & Design](https://docs.google.com/presentation/d/1gsQjfOLH1QZSmoDJVV3c90BSGuMOco71sh1UKWgAuU0/edit?usp=sharing)
 * maggiolo: []()
-* tacticsCH : []() 
+* tacticsCH : [WaitingBookPage, Modal on Kick, DrawingPage](https://docs.google.com/presentation/d/1KwyJO78kkOtQean1cC-cilvzvaHIZ54FtfUX98iUuKM/edit?usp=sharing) 
 
 ## Issues clôturées 🚫
 * Disponible [ici](https://github.com/GinierClasses/teamproject-thyrel-team/milestone/5?closed=1)
