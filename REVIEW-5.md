@@ -28,3 +28,8 @@ Nous avons réalisé une review globale en effectuant une présentation slides e
 * [Try to Update Draw component to match with ANY width with the same Ratio](https://github.com/GinierClasses/holydraw/issues/287)
 * [Update the Lobby Pages](https://github.com/GinierClasses/holydraw/issues/291)
 * [Update the AppLayout and GameLayout](https://github.com/GinierClasses/holydraw/issues/292)
+* [Create the SizePicker component v2](https://github.com/GinierClasses/holydraw/issues/290)
+* [Update the ColorPicker with new maquette](https://github.com/GinierClasses/holydraw/issues/289)
+* [Create the RandomColor on ColorPicker ](https://github.com/GinierClasses/holydraw/issues/294)
+* [Add the React Color Picker on component](https://github.com/GinierClasses/holydraw/issues/293)
+* [Update styles of Start and Write page (StartForm))](https://github.com/GinierClasses/holydraw/issues/286)
