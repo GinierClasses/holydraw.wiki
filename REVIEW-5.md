@@ -26,4 +26,5 @@ Nous avons réalisé une review globale en effectuant une présentation slides e
 * [Bug: les buttons ne ce cliquent pas toujours](https://github.com/GinierClasses/holydraw/issues/279)
 * [Let the possibilities to add only one point on the canvas](https://github.com/GinierClasses/holydraw/issues/288)
 * [Try to Update Draw component to match with ANY width with the same Ratio](https://github.com/GinierClasses/holydraw/issues/287)
-* [Update the Lobby Pages]https://github.com/GinierClasses/holydraw/issues/291
+* [Update the Lobby Pages](https://github.com/GinierClasses/holydraw/issues/291)
+* [Update the AppLayout and GameLayout](https://github.com/GinierClasses/holydraw/issues/292)
