@@ -11,6 +11,7 @@ Nous avons réalisé une review globale en effectuant une présentation slides e
 ## Issues reportées au prochain sprint 🔜
 * [Homogène de tous les avatar](https://github.com/GinierClasses/holydraw/issues/220)
 * [Handle the case If same user try to reconnect with the same token on a Room](https://github.com/GinierClasses/holydraw/issues/198)
+* [Create the Book pages](https://github.com/GinierClasses/holydraw/issues/261)
 
 ## Issues abandonnées (temporairement) 🚮
 * Aucune 🤸‍♂️
