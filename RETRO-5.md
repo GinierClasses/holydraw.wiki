@@ -20,4 +20,4 @@
 
 ------
 ## ⚠ Points retenus : 
-* Tous les jours, toute la team doit <u moins envoyer 1 message “check” pour démontrer avoir check toutes les PULL REQUEST en cours et la sienne.
+* Tous les jours, toute la team doit au moins envoyer 1 message “check” pour démontrer avoir check toutes les PULL REQUEST en cours et la sienne.
