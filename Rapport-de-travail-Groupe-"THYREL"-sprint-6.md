@@ -25,11 +25,12 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 
 ## Difficultés rencontrées ⚔
 
-* 
+* Penser le nouveau design
+* Adapter le nouveau design au mobile
 
 ## Solutions 🔨
 
-* 
+* Maquette faite sur figma
 
 ## Conclusion 🔚
 
