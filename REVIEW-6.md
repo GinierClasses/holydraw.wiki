@@ -26,3 +26,4 @@
 * [Create the controller to update RoomMode (UpdateSettings)](https://github.com/GinierClasses/holydraw/issues/350)
 * [Implement restrictions on Fronted and backend](https://github.com/GinierClasses/holydraw/issues/351)
 * [Adatpté Start a story et les phrase randoms](https://github.com/GinierClasses/holydraw/issues/352)
+* [Homogène des "Rond" pour la couleur](https://github.com/GinierClasses/holydraw/issues/353)
