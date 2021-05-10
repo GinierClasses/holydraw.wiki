@@ -7,3 +7,7 @@
 * Pouvoir mettre des images venant de la galery / photo
 * Ajouter un background style whatsapp
 * Download de l'album
+
+---
+
+* Avoir une couleur "?" où on aura une couleur aléatoire ✅
