@@ -14,3 +14,8 @@
 * [convert start and write page to horizontal](https://github.com/GinierClasses/holydraw/issues/336)
 * [Create the Draw component V2 for mobile](https://github.com/GinierClasses/holydraw/issues/321)
 * [Create the Draw component V2 for Desktop](https://github.com/GinierClasses/holydraw/issues/322)
+* []()
+* []()
+* []()
+* []()
+* []()
