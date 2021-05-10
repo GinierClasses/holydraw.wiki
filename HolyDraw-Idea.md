@@ -3,7 +3,7 @@
 * faire un mode "Phrase beaucoup trop longue"
 * pouvoir regenerer le token de la room
 * ajouter des easter-egg (Mcdo R)
-* Pour la waiting page = avoir quelque chose pour patienter (exemple site melvyn)
+* Pour la waiting page = avoir quelque chose pour patienter, style envoyer des messages preécrits marrants à l'owner (exemple site melvyn)
 * Pouvoir mettre des images venant de la galery / photo
 * Ajouter un background style whatsapp
 * Download de l'album
