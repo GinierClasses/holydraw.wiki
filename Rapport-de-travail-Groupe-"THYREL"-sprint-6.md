@@ -34,7 +34,9 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 ## Conclusion 🔚
 
 * Le sprint à été productif.
-* ??
+* Faire la page du Book et toute sa logique reporté au prochain sprint
+* Deploy bdd sur digital ocean reporté au prochain sprint
+* Très bon refactor du design
 
 ## Annexes 
 * [[RETRO 6]]
