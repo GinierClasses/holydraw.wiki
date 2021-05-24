@@ -8,9 +8,9 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 ## Objectif
 
 * Faire une page de Book et Draw NICKEL en responsive
-* Ajouté la possibilité de changé de Mode (OneWord / Standard)
-* Ajouté la possibilité de refresh le token
-* AJouté la possibilité d'ajouté des réactions au dession
+* Ajouter la possibilité de changer de Mode (OneWord / Standard)
+* Ajouter la possibilité de refresh le token
+* Ajouter la possibilité d'ajouter des réactions aux dessins
 
 ## Table des matières 🧾
 
@@ -26,18 +26,20 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 
 ## Difficultés rencontrées ⚔
 
-* Rajouté une table au bonne endroit pour les réactions
-* Réussir à ce coordonné pour les réactions
+* L'ajout d'une table au bonne endroit dans la BDD pour les réactions
+* Réussir à se coordonner concernant les réactions
 
 ## Solutions 🔨
 
-* Discution de toute l'équipe pour palier au problème
+* Discussion de toute l'équipe pour palier au problème
 
 ## Conclusion 🔚
 
-* Le sprint à été productif en nouveauté
-* Il est difficile d'ajouté une feathure si tous le monde ne comprend pas les enjeux
-* Il est facile de modifié des choses dans notre codebase
+* Le sprint a été productif en nouveauté
+* Le sprint a néanmoins été très pauvre en ce qui concerne l'avancement
+* Approche des examens qui mettent en péril l'avancement
+* Il est difficile d'ajouter une feature si tous le monde ne comprend pas les enjeux
+* Il est facile de modifier des choses dans notre codebase
 
 ## Annexes 
 * [[RETRO 7]]
