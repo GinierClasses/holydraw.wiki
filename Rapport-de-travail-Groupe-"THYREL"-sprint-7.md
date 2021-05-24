@@ -42,6 +42,7 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 * Il est facile de modifier des choses dans notre codebase
 
 ## Annexes 
+* [[RETRO N7]]
 * [[RETRO 7]]
 * [[REVIEW 7]]
 * Velocité [Story point](https://docs.google.com/spreadsheets/d/136NMh6KzaPNEnnRcrg0ePE6v1GuflSxzlXknB09pG4M/edit?usp=sharing)
