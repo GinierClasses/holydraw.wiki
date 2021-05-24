@@ -11,6 +11,6 @@ Voici tous les ticket reporté au sprint prochain (8), aucun ticket ne sera rajo
 * Dragana: 2 tickets reportés, 2 tickets terminées
 * Melvyn: 1 ticket reporté, 9 tickets terminées
 
-![Capture d’écran 2021-05-24 à 13 50 19](https://user-images.githubusercontent.com/56388157/119344219-b3597500-bc97-11eb-9778-4dfa8bd81235.png)
+![Capture d’écran 2021-05-24 à 13 52 28](https://user-images.githubusercontent.com/56388157/119344408-eb60b800-bc97-11eb-8708-ed9dd46de28d.png)
 
 Il est effectivement dommage d'avoir au tant de ticket non terminée avec pourtant une demande standard de storypoint.
