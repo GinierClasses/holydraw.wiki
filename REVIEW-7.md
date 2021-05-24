@@ -1,7 +1,8 @@
-Review à distance.
+## Issues clôturées 🚫
+* Disponible [ici](https://github.com/GinierClasses/teamproject-thyrel-team/milestone/7?closed=1)
 
-Point ressortie: 
-- pas beaucoup bosser, sprint compliqué
-- faire des nouvelles feature ne donne pas plus envie de bosser
+## Issues reportées au prochain sprint 🔜
+* Toutes les issues non clôturées de ce sprint.
 
-Pas plus d'information en vue de cette rétro particulière à distance.
+## Issues créées pour le prochain sprint 🆕
+* Aucune en raison de l'avancement du sprint relativement ralenti.
