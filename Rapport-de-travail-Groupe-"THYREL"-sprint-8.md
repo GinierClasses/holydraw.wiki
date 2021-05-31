@@ -1,17 +1,42 @@
-## Table des matières
+# HolyDraw 👨‍🎨
 
-## Doc technique
-* Framework
+Application qui reprend le concept du téléphone arabe, en y intégrant du dessin 🎨.
 
-* Conception
+Il sera indispensable d'utiliser des Frameworks ainsi qu'une bonne gestion du Flux.
+Voici d'où vient notre [inspiration](https://garticphone.com/).
 
-## Difficultés rencontrées
+## Objectif
 
-## Solutions
+* Terminer l'ajout de mode avec le One Word
+* Terminer la possibilité d'ajouter des réactions aux dessins
+* Corriger bugs
 
-## Conclusion
+## Table des matières 🧾
 
-## Annexe :
-* Journal de travail sprint
+* Doc Technique
+* Difficultés rencontrées
+* Solutions
+* Conclusion
+* Annexe
 
-* Journal de travail retro
+## Doc technique 💻
+
+[[Doc technique 💻]]
+
+## Difficultés rencontrées ⚔
+
+* 
+
+## Solutions 🔨
+
+* 
+
+## Conclusion 🔚
+
+*
+
+## Annexes 
+* [[RETRO 8]]
+* [[REVIEW 8]]
+* Velocité [Story point](https://docs.google.com/spreadsheets/d/136NMh6KzaPNEnnRcrg0ePE6v1GuflSxzlXknB09pG4M/edit?usp=sharing)
+* [Graphique par sprint](https://docs.google.com/presentation/d/1XWKLEcVhr06RZ4onlQKz8_d8RkAJpkRVQjg4l3o4yII/edit?usp=sharing)
