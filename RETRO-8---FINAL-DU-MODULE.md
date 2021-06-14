@@ -1,11 +1,2 @@
-## ⚠ Points améliorés du sprint 7 : 
-*
-
----------
-
-## Retro du sprint 8 ! 🙌
-* 
-
-------
-## ⚠ Points retenus : 
+## Retro du sprint 8 et de la fin du module ! 🙌
 * 
