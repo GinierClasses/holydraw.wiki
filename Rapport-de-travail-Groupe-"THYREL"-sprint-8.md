@@ -25,15 +25,15 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 
 ## Difficultés rencontrées ⚔
 
-* 
+* Sprint en période d'examen
 
 ## Solutions 🔨
 
-* 
+* La priorité a été donnée aux examens
 
 ## Conclusion 🔚
 
-*
+* 
 
 ## Annexes 
 * [[RETRO 8]]
