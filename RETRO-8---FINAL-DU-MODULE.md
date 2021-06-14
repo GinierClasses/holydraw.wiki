@@ -1,2 +1,5 @@
 ## Retro du sprint 8 et de la fin du module ! 🙌
-* 
+
+| Appreciation | Bien | Nul | Love +++ |
+|-------|---------|---------|---------|
+|<img src="https://user-images.githubusercontent.com/60596505/121876908-56873280-cd0a-11eb-959e-a8bfba14ee25.PNG" width="450"/>|<img src="https://user-images.githubusercontent.com/60596505/121876914-571fc900-cd0a-11eb-9a80-acecd11caa48.PNG" width="400"/><img src="https://user-images.githubusercontent.com/60596505/121876916-571fc900-cd0a-11eb-8071-995142f8242c.PNG" width="400"/>|<img src="https://user-images.githubusercontent.com/60596505/121876922-57b85f80-cd0a-11eb-89ba-de4d1b26ff1c.PNG" width="450"/><img src="https://user-images.githubusercontent.com/60596505/121876925-5850f600-cd0a-11eb-9ad4-cd8583c783ae.PNG" width="450"/>|<img src="https://user-images.githubusercontent.com/60596505/121876919-57b85f80-cd0a-11eb-84b9-f68c91118847.PNG" width="450"/><img src="https://user-images.githubusercontent.com/60596505/121876920-57b85f80-cd0a-11eb-930d-bf22f5f43196.PNG" width="450"/>|
