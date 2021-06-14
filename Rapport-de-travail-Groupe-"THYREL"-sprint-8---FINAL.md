@@ -33,7 +33,9 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 
 ## Conclusion 🔚
 
-* 
+* Le mode One Word a été ajouté.
+* Il s'agissait du dernier sprint.
+* HolyDraw est opérationnel pour faire des parties.
 
 ## Annexes 
 * [[RETRO 8 - FINAL DU MODULE]]
