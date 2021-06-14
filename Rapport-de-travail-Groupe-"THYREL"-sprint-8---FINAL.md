@@ -30,10 +30,12 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 ## Solutions 🔨
 
 * La priorité a été donnée aux examens
+* 
 
 ## Conclusion 🔚
 
 * Le mode One Word a été ajouté.
+* Les réactions n'ont pas pu être intégrées.
 * Il s'agissait du dernier sprint.
 * HolyDraw est opérationnel pour faire des parties.
 
