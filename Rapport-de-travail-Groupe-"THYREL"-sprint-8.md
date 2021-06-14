@@ -36,7 +36,7 @@ Voici d'où vient notre [inspiration](https://garticphone.com/).
 * 
 
 ## Annexes 
-* [[RETRO 8]]
+* [[RETRO 8 - FINAL DU MODULE]]
 * [[REVIEW 8]]
 * Velocité [Story point](https://docs.google.com/spreadsheets/d/136NMh6KzaPNEnnRcrg0ePE6v1GuflSxzlXknB09pG4M/edit?usp=sharing)
 * [Graphique par sprint](https://docs.google.com/presentation/d/1XWKLEcVhr06RZ4onlQKz8_d8RkAJpkRVQjg4l3o4yII/edit?usp=sharing)
